@@ -55,7 +55,7 @@ export default function KnowledgeBaseSearch() {
       {/* Main Content */}
       <main className="flex-grow p-6">
         <div className="max-w-4xl mx-auto">
-            <KnowledgeSearch />
+          <KnowledgeSearch />
         </div>
       </main>
     </div>
